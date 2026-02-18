@@ -1,0 +1,12 @@
+# Node
+node_modules/
+
+# Environment variables
+.env
+
+# Builds
+dist/
+build/
+
+# Logs
+npm-debug.log*
