@@ -1,2 +1,1 @@
-# proyecto-prueba
-En este repositorio adjunto un proyecto en el cual practique como usar un backend por separado usando API para conectarlo a mi frontend
+En este proyecto desarrollé una aplicación de notas utilizando NestJS v10 sobre Node.js v20 para el backend y React v18 para el frontend, junto con HTML5 y CSS3 para la estructura y el diseño de la interfaz. Para la base de datos utilicé Prisma ORM v5, lo que me permitió definir el esquema de datos y manejar operaciones CRUD de forma segura y eficiente. La aplicación permite crear, archivar, desarchivar y eliminar notas, conectando el frontend y el backend mediante una API REST. Elegí estas tecnologías por su uso en proyectos reales, su escalabilidad y buenas prácticas de desarrollo
